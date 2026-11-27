@@ -27,7 +27,7 @@ __pycache__/
 Thumbs.db
 
 # Data
-data/
+/data/
 *.csv
 *.parquet
 *.feather
